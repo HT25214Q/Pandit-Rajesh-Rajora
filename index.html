@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पंडित राजेश राजोरा | पंडित राजेश राजोरा</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* LINE 12: Website ka Fonts aur Basic Design */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #ffffff; scroll-behavior: smooth; }
+        .hero-section { background: #fffcf7; border-bottom: 6px solid #ff9933; }
+        .gold-text { color: #b35900; }
+        
+        /* LINE 18: Rashifal Card ka Design */
+        .rashi-card { border: 1px solid #ddd; transition: 0.3s; background: #fff; border-radius: 12px; }
+        .rashi-card:hover { border-color: #ff9933; transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        /* LINE 22: Ticker (Chalti hui patti) ka Design */
+        .ticker { background: #b35900; color: white; padding: 10px 0; font-weight: bold; }
+        
+        /* LINE 25: Shop Section ke Cards ka Design */
+        .shopping-card { border: 1px solid #eee; border-radius: 15px; padding: 15px; text-align: center; background: #fff; transition: 0.3s; }
+        .shopping-card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        /* LINE 29: Stylish Popup (Modal) ka CSS code */
+        #rashiModal { display: none; position: fixed; z-index: 999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); backdrop-filter: blur(5px); }
+        .modal-box { background: white; margin: 10% auto; padding: 30px; border-radius: 20px; width: 90%; max-width: 500px; text-align: center; border: 4px solid #ff9933; animation: zoomIn 0.3s; }
+        @keyframes zoomIn { from {transform: scale(0.8); opacity: 0;} to {transform: scale(1); opacity: 1;} }
+    </style>
+</head>
+<body>
+
+    <div class="ticker shadow-lg">
+        <marquee>
+            ✨ आज का पंचांग: <span id="current-date"></span> | दिन: <span id="current-day"></span> | नक्षत्र: पुष्य | अभिजित मुहूर्त: 11:45 AM - 12:30 PM | पंडित जी से संपर्क: +91 98XXX-XXXXX ✨
+        </marquee>
+    </div>
+
+    <nav class="flex justify-between items-center px-10 py-5 bg-white sticky top-0 z-50 shadow-sm">
+        <div class="text-2xl font-bold gold-text uppercase tracking-widest">पंडित राजेश राजोरा</div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#home" class="hover:text-orange-600">होम</a>
+            <a href="#rashifal" class="hover:text-orange-600">आज का राशिफल</a>
+            <a href="#gallery" class="hover:text-orange-600">गैलरी</a>
+            <a href="#shop" class="hover:text-orange-600">पूजा सामग्री</a>
+            <a href="#location" class="hover:text-orange-600">स्थान</a>
+        </div>
+        <a href="https://wa.me/91XXXXXXXXXX" class="bg-green-600 text-white px-6 py-2 rounded-full font-bold">WhatsApp Chat</a>
+    </nav>
+
+    <section id="home" class="hero-section px-10 py-20 min-h-[80vh] flex items-center">
+        <div class="container mx-auto flex flex-col md:row items-center justify-between gap-10 md:flex-row">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-orange-600 font-bold mb-4 tracking-tighter">|| जय श्री कृष्णा ||</h2>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-gray-800 mb-6 leading-tight">
+                    श्री ज्योतिषाचार्य एवं <br><span class="gold-text underline">हस्तरेखा विशेषज्ञ</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                   <ul class="list-disc pl-6 space-y-2 text-gray-700 text-lg leading-relaxed">
+
+  <li>श्रीमद्भागवत कथा</li>
+  <li>वार्षिक राशिफल</li>
+  <li>सभी ग्रह वास्तुशांति</li>
+  <li>पितृदोष के कारण तनाव व पारिवारिक मतभेद</li>
+  <li>आर्थिक पक्ष कमजोर होना</li>
+  <li>मांगलिक कुंडली होने पर सगाई में बाधा</li>
+  <li>व्यवसाय में रुकावटें</li>
+  <li>बच्चों के करियर सम्बन्धी सभी समस्याओं का समाधान</li>
+  <li>जन्मकुंडली व प्रश्न कुंडली द्वारा समाधान</li>
+  <li>हस्तरेखा द्वारा सटीक मार्गदर्शन</li>
+  <li>डॉ. साहब की रिपोर्ट में बीमारी न आना फिर भी कष्ट</li>
+  <li>घर से बीमारी का न जाना</li>
+  <li>अचानक समस्या का आना</li>
+  <li>सभी समस्याओं का पूर्ण समाधान</li>
+  <li>संगीतमय सुंदरकांड</li>
+  <li>हवन, यज्ञ एवं वास्तु शांति</li>
+  <li>कुंडली का सटीक विश्लेषण</li>
+
+</ul>
+
+                </p>
+                <div class="flex flex-col md:flex-row gap-5">
+                    <a href="#contact" class="bg-orange-600 text-white px-10 py-4 rounded-xl font-bold text-xl shadow-2xl hover:bg-orange-700 transition">₹151 अपॉइंटमेंट</a>
+                    <div class="bg-white border p-4 rounded-xl flex items-center gap-3">
+                        <i class="fas fa-user-tie text-3xl gold-text"></i>
+                        <div>
+                            <p class="text-xs uppercase text-gray-400 font-bold">विशेषज्ञ</p>
+                            <p class="font-bold">पंडित जी मंदसौर मध्यप्रदेश </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex flex-col items-center relative">
+    
+    <!-- Background glow -->
+    <div class="absolute -z-10 w-[620px] h-[620px] bg-orange-0 rounded-full blur-3xl"></div>
+
+    <!-- Image -->
+    <img 
+        src="images/PAPA.png"
+        alt="Pandit Rajesh Rajoraka"
+        class="w-[520px] h-auto object-contain rounded-2xl shadow-2xl"
+    >
+
+    <!-- Name below image -->
+    <h1 class="mt-5 text-2xl font-bold text-gray-1500">
+        Pandit Rajesh Rajora
+    </h1>
+
+    <p class="text-sm text-gray-500 mt-1">
+        Astrologer & Vastu Expert 
+    </p>
+    <p class="text-sm text-gray-500 mt-1">
+        Mob.9424097227
+    </p>
+
+</div>
+
+            
+        </div>
+    </section>
+
+    <section id="rashifal" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 gold-text">दैनिक राशिफल (12 राशियां)</h2>
+            
+            <div 
+            class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                
+      <script>
+    // 100% Sahi Astrology Icons (Verified by Name)
+    const rashiData = [
+        {n: "मेष", i: "aries", url: "https://cdn-icons-png.flaticon.com/512/2586/2586524.png"}, 
+        {n: "वृषभ", i: "taurus", url: "https://cdn-icons-png.flaticon.com/512/2586/2586536.png"}, 
+        {n: "मिथुन", i: "gemini", url: "https://cdn-icons-png.flaticon.com/512/2586/2586527.png"}, 
+        {n: "कर्क", i: "cancer", url: "https://cdn-icons-png.flaticon.com/512/2586/2586525.png"}, 
+        {n: "सिंह", i: "leo", url: "https://cdn-icons-png.flaticon.com/512/2586/2586529.png"}, 
+        {n: "कन्या", i: "virgo", url: "https://cdn-icons-png.flaticon.com/512/2586/2586537.png"}, 
+        {n: "तुला", i: "libra", url: "https://cdn-icons-png.flaticon.com/512/2586/2586530.png"}, 
+        {n: "वृश्चिक", i: "scorpio", url: "https://cdn-icons-png.flaticon.com/512/2586/2586534.png"}, 
+        {n: "धनु", i: "sagittarius", url: "https://cdn-icons-png.flaticon.com/512/2586/2586533.png"}, 
+        {n: "मकर", i: "capricorn", url: "https://cdn-icons-png.flaticon.com/512/2586/2586526.png"}, 
+        {n: "कुंभ", i: "aquarius", url: "https://cdn-icons-png.flaticon.com/512/2586/2586523.png"}, 
+        {n: "मीन", i: "pisces", url: "https://cdn-icons-png.flaticon.com/512/2586/2586532.png"}
+    ];
+
+    rashiData.forEach((r) => {
+        document.write(`
+            <div class="rashi-card p-6 text-center cursor-pointer bg-white rounded-xl border hover:shadow-md transition-all" 
+                 onclick="showStylishRashi('${r.n}', 'आज आपका दिन मंगलमय होगा।', '${r.i}')">
+                <img src="${r.url}" 
+                     class="w-16 h-16 mx-auto mb-3" 
+                     style="filter: contrast(1.5);" 
+                     alt="${r.n}">
+                <h3 class="font-bold text-lg text-gray-800">${r.n}</h3>
+            </div>
+        `);
+    });
+</script>
+</script>
+    
+
+</script>
+                            </div>
+                    
+    
+        </script>
+            </div>
+        </div>
+    </section>
+
+    <div id="rashiModal">
+        <div class="modal-box shadow-2xl">
+            <img id="modalIcon" src="" class="w-20 mx-auto mb-4">
+            <h2 id="modalTitle" class="text-2xl font-bold gold-text mb-4"></h2>
+            <p id="modalDesc" class="text-lg text-gray-700"></p>
+            <button onclick="closeModal()" class="mt-6 bg-orange-600 text-white px-8 py-2 rounded-full font-bold">बंद करें</button>
+        </div>
+    </div>
+
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-1/3 bg-orange-600 p-10 text-white">
+                <h3 class="text-3xl font-bold mb-5">पंडित जी से बात करें</h3>
+                <p class="mb-5">कुंडली विश्लेषण, वास्तु दोष या किसी भी समस्या के लिए विवरण भरें।</p>
+                <div class="mt-10 border-t pt-5">
+                    <p class="font-bold"><i class="fas fa-phone"></i> +91 9424097227 </p>
+                    <p class="text-sm mt-2 font-bold italic">परामर्श शुल्क: ₹151</p>
+                </div>
+            </div>
+            <form id="whatsappForm" class="md:w-2/3 p-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" id="name" placeholder="पूरा नाम" class="p-3 border-b-2 outline-none focus:border-orange-500" required>
+                <input type="date" id="dob" class="p-3 border-b-2 outline-none" required>
+                <input type="time" id="tob" class="p-3 border-b-2 outline-none" required>
+                <input type="text" id="place" placeholder="जन्म स्थान" class="p-3 border-b-2 outline-none" required>
+                <button type="submit" class="md:col-span-2 bg-green-600 text-white py-4 rounded-xl font-bold text-xl uppercase shadow-lg hover:bg-green-700">WhatsApp पर परामर्श लें</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="shop" class="py-20 bg-white px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 gold-text">सिद्ध पूजन सामग्री एवं रत्न</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 container mx-auto">
+            <div class="shopping-card">
+                <img src="https://img.icons8.com/color/96/prayer-beads.png" class="mx-auto mb-4 rounded-lg">
+                <h3 class="font-bold text-xl">सिद्ध रुद्राक्ष माला</h3>
+                <p class="text-orange-600 font-bold">₹501/-</p>
+                <button onclick="orderNow('रुद्राक्ष माला')" class="mt-4 bg-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold">अभी खरीदें</button>
+            </div>
+            <div class="shopping-card">
+                <img src="https://img.icons8.com/color/96/ruby.png" class="mx-auto mb-4 rounded-lg">
+                <h3 class="font-bold text-xl">राशि अनुसार रत्न</h3>
+                <p class="text-orange-600 font-bold">₹2100/-</p>
+                <button onclick="orderNow('रत्न')" class="mt-4 bg-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold">अभी खरीदें</button>
+            </div>
+            <div class="shopping-card">
+                <img src="https://img.icons8.com/color/96/spiritual-meditation.png" class="mx-auto mb-4 rounded-lg">
+                <h3 class="font-bold text-xl">वास्तु दोष यंत्र</h3>
+                <p class="text-orange-600 font-bold">₹751/-</p>
+                <button onclick="orderNow('वास्तु यंत्र')" class="mt-4 bg-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold">अभी खरीदें</button>
+            </div>
+            <div class="shopping-card">
+                <img src="https://img.icons8.com/color/96/crystal.png" class="mx-auto mb-4 rounded-lg">
+                <h3 class="font-bold text-xl">स्फटिक माला</h3>
+                <p class="text-orange-600 font-bold">₹351/-</p>
+                <button onclick="orderNow('स्फटिक माला')" class="mt-4 bg-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold">अभी खरीदें</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 bg-gray-50 container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 gold-text">अनुष्ठान एवं कथा वीडियो गैलरी</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/W0NpmMxf4zs"></iframe>
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/l58cECIeJlM"></iframe>
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/pa7Xnq4yGuk"></iframe>
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/V45ViZBB2_Q"></iframe>
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/2TA2C4hmO3I"></iframe>
+            <iframe class="w-full h-56 rounded-xl shadow-lg border" src="https://www.youtube.com/embed/VS4n4JWHPEA"></iframe>
+        </div>
+        
+       <h2 class="text-3xl font-bold text-center mt-20 mb-10 gold-text">कार्यक्रम फोटो गैलरी </h2>
+
+
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2">
+    <img src="images/1.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[100px] md:h-[100px] lg:h-[200px]">
+    <img src="images/2.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/3.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/4.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/5.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/6.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/7.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/8.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/9.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/10.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/11.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+    <img src="images/12.jpg" class="rounded-lg shadow transition transform hover:scale-105 object-contain w-full h-[200px] sm:h-[250px] md:h-[300px] lg:h-[200px]">
+</div>
+
+
+
+
+            </script>
+        </div>
+    </section>
+
+    <<section id="location" class="py-20 w-full">
+
+    <h2 class="text-4xl font-bold text-center mb-12 gold-text">
+        हमारा कार्यालय (Location)
+    </h2>
+
+    <!-- Map + Office Photo -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+
+        <!-- LEFT : Google Map -->
+        <div class="w-full h-[450px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7285.403102178208!2d75.0660253!3d24.0768123!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39642deeee8a9ed7%3A0xb0eaccbc65cafe3c!2sRajesh%20Rajora%20Astrology!5e0!3m2!1sen!2sin!4v1766645057050!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+                class="w-full h-full"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <!-- RIGHT : Office Photo -->
+        <div class="class="w-full h-full object-contain bg-white"
+">
+            <img
+                src="images/Office.jpg"
+                alt="Office Photo"
+                class="w-full h-full object-cover">
+        </div>
+
+    </div>
+
+    <p class="text-center mt-6 text-4xl text-gray-800 font-bold">
+    पता: भावसार नमकीन के पास, गीता भवन रोड, मंदसौर
+</p>
+
+
+</section>
+
+    </section>
+
+    <footer class="bg-gray-100 py-10 text-center border-t">
+        <div class="flex justify-center space-x-10 mb-6 text-3xl gold-text">
+            <i class="fab fa-facebook hover:scale-110 cursor-pointer"></i>
+            <i class="fab fa-youtube hover:scale-110 cursor-pointer"></i>
+            <i class="fab fa-instagram hover:scale-110 cursor-pointer"></i>
+        </div>
+        <p class="text-gray-600">© 2025 हरिओम शर्मा सीतामऊ सर्वाधिकार सुरक्षित।</p>
+        <p class="text-xs text-gray-400 mt-2 italic">Citizens can get services through online <strong class="text-gray-500"></strong>.</p>
+    </footer>
+
+    <script>
+        // Note: Ticker mein date aur din ko update karne ke liye
+        function updateClock() {
+            const now = new Date();
+            const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+            const dayOptions = { weekday: 'long' };
+            document.getElementById('current-date').innerText = now.toLocaleDateString('hi-IN', dateOptions);
+            document.getElementById('current-day').innerText = now.toLocaleDateString('hi-IN', dayOptions);
+        }
+        updateClock();
+
+        // Note: Rashifal ka Stylish Popup kholne ke liye
+        function showStylishRashi(name, desc, icon) {
+            document.getElementById('modalTitle').innerText = name + " राशिफल";
+            document.getElementById('modalDesc').innerText = desc;
+            document.getElementById('modalIcon').src = `https://img.icons8.com/color/96/astrology-${icon}.png`;
+            document.getElementById('rashiModal').style.display = "block";
+        }
+
+        // Note: Popup band karne ke liye
+        function closeModal() {
+            document.getElementById('rashiModal').style.display = "none";
+        }
+
+        // Note: Modal ke bahar click karne par band ho jaye
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('rashiModal')) closeModal();
+        }
+
+        // Note: WhatsApp Form bhejane ka logic
+        document.getElementById('whatsappForm').onsubmit = function(e) {
+            e.preventDefault();
+            const n = document.getElementById('name').value;
+            const d = document.getElementById('dob').value;
+            const t = document.getElementById('tob').value;
+            const p = document.getElementById('place').value;
+            const text = `नमस्ते पंडित जी,\nनाम: ${n}\nजन्म तिथि: ${d}\nसमय: ${t}\nस्थान: ${p}\nकृपया कुंडली देखें।`;
+            window.open(`https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        // Note: Shop se order bhejane ka logic
+        function orderNow(item) {
+            window.open(`https://wa.me/91XXXXXXXXXX?text=नमस्ते पंडित जी, मुझे "${item}" की जानकारी चाहिए।`, '_blank');
+        }
+    </script>
+</body>
+</html>
